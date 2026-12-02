@@ -1,10 +1,13 @@
 # Maison du Chocolat 🍫✨
 
+Projeto desenvolvido pelo estudante Luis Egidio Dalmaz sob orientação do professor Vinícius Bortolini (SIAPE 1279203).
+
 Aplicativo mobile desenvolvido em **Flutter** que simula uma boutique de chocolates de luxo, com estética inspirada em grandes marcas da chocolateria fina (como Lindt, Kopenhagen e Cacau Show).
 
 ## 🎓 Propósito Educacional
 Este projeto foi desenvolvido com **fins exclusivamente educacionais e de estudo**, visando praticar e consolidar conceitos essenciais do desenvolvimento mobile com Flutter e Dart, incluindo:
 
+* **
 * **Gerenciamento de Estado:** Uso de `StatefulWidget` e `setState` para atualizar carrinho, favoritos e filtros em tempo real.
 * **Interface & Design (UI):** Estilização personalizada com tema escuro, paleta de luxo (marrom cacau e dourado) e componentes do Material Design 3.
 * **Navegação e Interatividade:** Navegação por abas (`NavigationBar`), modais de detalhes (`showModalBottomSheet`) e diálogos de confirmação.
