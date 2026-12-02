@@ -9,6 +9,7 @@ Este projeto foi desenvolvido com **fins exclusivamente educacionais e de estudo
 * **Interface & Design (UI):** Estilização personalizada com tema escuro, paleta de luxo (marrom cacau e dourado) e componentes do Material Design 3.
 * **Navegação e Interatividade:** Navegação por abas (`NavigationBar`), modais de detalhes (`showModalBottomSheet`) e diálogos de confirmação.
 * **Lógica de E-commerce:** Busca dinâmica, filtragem por categorias, cálculo de subtotal, aplicação de cupom de desconto (`CACAU15`) e opção de embalagem para presente.
+* **Imagens do projeto:** Em Documento sem titulo.pdf 
 
 ## 🛠️ Tecnologias Utilizadas
 * [Flutter](https://flutter.dev/) (Material Design 3)
